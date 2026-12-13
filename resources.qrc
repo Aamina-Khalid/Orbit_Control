@@ -1,0 +1,11 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/icons">
+        <file alias="arrow-down.png">resources/arrow-down.png</file>
+        <file alias="switch-on.png">resources/switch-on.png</file>
+        <file alias="switch-on@2x.png">resources/switch-on@2x.png</file>
+        <file alias="switch-off.png">resources/switch-off.png</file>
+        <file alias="switch-off@2x.png">resources/switch-off@2x.png</file>
+        <file alias="app.png">resources/app.png</file>
+    </qresource>
+</RCC>
